@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+venv/
+
+# OS
+.DS_Store
+
+# Large model file (don’t upload)
+shape_predictor_68_face_landmarks.dat
+
+# Optional
+*.log
